@@ -30,3 +30,8 @@
   |-- settings.gradle.kts
   |---------------------------
 ```
+
+
+## `shared folder`
+* All the modules like `androidMain`, `commonMain`, `iosMain`.
+* 
